@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# FastAPI logs
+*.log
+
+# IDE/editor settings
+.vscode/
+*.swp
+.idea/
+
+# Alembic migration cache
+alembic/versions/__pycache__/
+
+# React build if placed inside backend (optional)
+build/
